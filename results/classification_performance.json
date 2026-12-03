@@ -1,0 +1,61 @@
+{
+  "dataset": "MNIST CSV",
+  "sampling": {
+    "strategy": "stratified by digit label",
+    "training_samples": 2000,
+    "test_samples": 1000,
+    "random_state": 42
+  },
+  "models": {
+    "logistic_regression_even_digit": {
+      "config": {
+        "learning_rate": 0.2,
+        "epochs": 200
+      },
+      "metrics": {
+        "accuracy": 0.882,
+        "precision": 0.878968253968254,
+        "recall": 0.886,
+        "f1_score": 0.8824701195219122,
+        "confusion_matrix": {
+          "TP": 443,
+          "FP": 61,
+          "FN": 57,
+          "TN": 439
+        }
+      }
+    },
+    "gradient_boosting_even_digit": {
+      "config": {
+        "n_estimators": 15,
+        "learning_rate": 0.1,
+        "max_depth": 2
+      },
+      "metrics": {
+        "accuracy": 0.849,
+        "precision": 0.8469184890656064,
+        "recall": 0.852,
+        "f1_score": 0.8494516450648055,
+        "confusion_matrix": {
+          "TP": 426,
+          "FP": 77,
+          "FN": 74,
+          "TN": 423
+        }
+      }
+    },
+    "hierarchical_svm_digit": {
+      "config": {
+        "learning_rate": 0.001,
+        "lambda_param": 0.001,
+        "epochs": 30
+      },
+      "metrics": {
+        "accuracy": 0.777,
+        "macro_precision": 0.7819373819017013,
+        "macro_recall": 0.7769999999999999,
+        "macro_f1_score": 0.7761976376052206
+      }
+    }
+  }
+}
